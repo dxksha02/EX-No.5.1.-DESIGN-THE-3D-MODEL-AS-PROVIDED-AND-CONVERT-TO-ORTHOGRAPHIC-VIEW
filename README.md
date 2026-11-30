@@ -211,7 +211,7 @@ sheet.
 <img width="504" height="568" alt="image" src="https://github.com/user-attachments/assets/91c36cbf-2feb-4e78-8ca5-b64768ba888c" />
 
 
-32. Finally, save the completed 3D model and its engineering drawing using the appropriate file
+31. Finally, save the completed 3D model and its engineering drawing using the appropriate file
 name.
 
 
